@@ -139,9 +139,13 @@ Hussars represent a relentless melee cavalry. They are fast and deadly in close 
 * High melee damages
 * Low hitpoints
 
+---
+
 ##### Line Cavalry
 
 Line cavalry is an alternative to the hussars. They have more hitpoints but are less offensive. This cavalry is more resilient and is more convenient to use in line battles.
+
+---
 
 ##### Uhlan
 
@@ -153,6 +157,8 @@ Uhlans are light cavalry units wielding lances. They are quite alike hussars in 
 * High melee damages
 * Low hitpoints
 
+---
+
 ##### Lancer
 
 Lancers are fast heavy cavalry units with susbtantial hitpoints. They are particulary good against heavy cavalry such as cuirassiers and heavy dragoons. They are also good to destroy enemy artillery.
@@ -162,6 +168,8 @@ Lancers are fast heavy cavalry units with susbtantial hitpoints. They are partic
 * Fast
 * Good melee damage
 * Good hitpoints
+
+---
 
 ##### Dragoon
 
@@ -174,6 +182,8 @@ Dragoons represent a very versatile kind of cavalry. They can fire a carabin and
 * Standard melee damage
 * Standard hitpoints
 
+---
+
 ##### Heavy Dragoon
 
 Heavy dragoons represent an elite ranged heavy cavalry. As their light counterpart, they can fire carabins and can draw their sabers when in close combat. They are not as resilient and not as deadly in melee as the cuirassiers but they are more versatile and having some of them in your army will surely help you achieve victory.
@@ -185,7 +195,12 @@ Heavy dragoons represent an elite ranged heavy cavalry. As their light counterpa
 * Good melee damage
 * Good hitpoints
 
+---
+
 ##### Chasseur a Cheval
+
+---
+
 ##### Cuirassier
 
 Cuirassiers represent the elite heavy cavalry of the game. They are slow but deal great amount of damages in melee and are really hard to kill. A small group of cuirassier, if well organized, can easily massacre whole infantry regiments.
@@ -195,6 +210,8 @@ Cuirassiers represent the elite heavy cavalry of the game. They are slow but dea
 * Slow
 * Very good melee damage
 * Very good hitpoints
+
+---
 
 ##### Cavalry Archer
 
