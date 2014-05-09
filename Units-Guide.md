@@ -268,14 +268,27 @@ There are no real conceptual differences between the basic artillery and its hea
 
 ##### Howitzer
 
+Howitzers are long range artillery. They are mainly used to destroy enemy buildings and ships but can also cause some chaos in enemy infantry lines.
+
 # Officer's staff
 ##### Drummer
+
+Drummers play music throughout the battlefield. Place them next to infantry units to make them walk faster towards the enemy lines.
+
 ##### Flag Bearer
+
+Flag bearer enhance your troops morale, giving them a substantial hitpoint bonus when they stand next to their country's colors.
+
 ##### Officer
+
+Officers give orders to your infantry. Any infantry unit next to an officer will see its damages improved.
 
 # Civilians
 ##### Peasant
+Peasant are no different than AoE3 settlers. Peasants are the backbone of your economy. They can gather resources for you an build the necessary buildings you will need throughout the game.
+
 ##### Surgeon
+Surgeon can be trained in the church and can heal your units. Having some surgeons available behind your lines can surely help you keep a healthy army.
 
 # Ships
 ##### Fishing Boat
