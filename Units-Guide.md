@@ -130,6 +130,16 @@ Militia are often an equivalent to line infantry except that they are weaker.
 
 # Cavalry
 ##### Hussar
+
+Hussars consists in a relentless melee cavalry. They are fast and deadly in close combat but have not much hitpoints. They are perfect to harass infantry and annihilate light infantry or artillery but will surely die if the fight lasts too long. Be sure to wait that infantry regiments have fired before charging them otherwise you'll find yourself with a bunch of dead horses.
+
+*Summary*
+* Light cavalry
+* Fast
+* High melee damages
+* Low hitpoints
+
+
 ##### Line Cavalry
 ##### Uhlan
 ##### Lancer
