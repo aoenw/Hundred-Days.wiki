@@ -1,4 +1,3 @@
-![header](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/header.png)
 This is the **Units Guide** section of the *Hundred Days* wiki. You can find here concise information about the most common units of the mod.
 
 ## Summary
