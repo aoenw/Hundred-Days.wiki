@@ -199,6 +199,16 @@ Heavy dragoons represent an elite ranged heavy cavalry. As their light counterpa
 
 ##### Chasseur a Cheval
 
+Chasseurs a cheval can be seen as mounted skirmisher. They can shoot as far as light infantry and are therefore deadly to any infantry. They can defend defend themselves with a sword in melee but will not be a match for any other unit. They are not particulary good against cavalry but they are fast and perfect for harassing the enemy.
+
+*Summary*
+* Light ranged cavalry
+* Fast
+* Can shoot from a long distance
+* High firing damage
+* Low melee damage
+* Low hitpoints
+
 ---
 
 ##### Cuirassier
@@ -214,6 +224,16 @@ Cuirassiers represent the elite heavy cavalry of the game. They are slow but dea
 ---
 
 ##### Cavalry Archer
+
+Cavalry archers might seem archaic in napoleonic era but can still be really efficient on the battlefield. They are swift and can fire faster than musket wielders. They are perfect for hit and run. They are also useful to counter other light cavalry.
+
+*Summary*
+* Light ranged cavalry
+* Fast
+* Can shoot from medium distance but at a greater rate
+* Low hitpoints
+* Standard damage
+
 
 # Artillery
 ##### Sapper
