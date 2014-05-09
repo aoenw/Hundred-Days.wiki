@@ -4,7 +4,7 @@ This is the **Units Guide** section of the *Hundred Days* wiki. You can find her
 
 Please note also that each nation has different sets of units. So if you want to know precisely what units can a nation use, please refer to the [[Nations]] page of this wiki.
 
-## Summary
+# Summary
 * [Infantry](#infantry)
   * [Line Infantry](#line-infantry)
   * [Light Infantry](#light-infantry)
@@ -42,7 +42,7 @@ Please note also that each nation has different sets of units. So if you want to
   * [Frigate](#frigate)
   * [Monitor](#monitor)
 
-## Infantry
+# Infantry
 ##### Line Infantry
 ![line infantry](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/line-infantry.png)
 *Russian early line infantry regiment*
@@ -128,7 +128,7 @@ Voltigeurs are a compromise between line infantry and light infantry. They shoot
 
 Militia are often an equivalent to line infantry except that they are weaker.
 
-## Cavalry
+# Cavalry
 ##### Hussar
 ##### Line Cavalry
 ##### Uhlan
@@ -139,22 +139,22 @@ Militia are often an equivalent to line infantry except that they are weaker.
 ##### Cuirassier
 ##### Cavalry Archer
 
-## Artillery
+# Artillery
 ##### Sapper
 ##### Cannon
 ##### Heavy artillery
 ##### Howitzer
 
-## Officer's staff
+# Officer's staff
 ##### Drummer
 ##### Flag Bearer
 ##### Officer
 
-## Civilians
+# Civilians
 ##### Peasant
 ##### Surgeon
 
-## Ships
+# Ships
 ##### Fishing Boat
 ##### Privateer
 ##### Galleon
