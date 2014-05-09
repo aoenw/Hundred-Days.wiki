@@ -1,5 +1,4 @@
-# Infantry
-##### Line Infantry
+## Line Infantry
 ![line infantry](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/line-infantry.png)
 *Russian early line infantry regiment*
 
@@ -16,7 +15,7 @@ Line infantry is pretty basic however and acts more or less like cannon fodder. 
 
 ---
 
-##### Light Infantry
+## Light Infantry
 ![light infantry](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/light-infantry.png)
 *Austrian elite light infantry regiment*
 
@@ -31,7 +30,7 @@ Light infantry units are fast and elite riflemen able to shoot from long distanc
 
 ---
 
-##### Riflemen
+## Riflemen
 ![riflemen](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/riflemen.png)
 *British riflemen regiment*
 
@@ -39,7 +38,7 @@ Riflemen are a variant of basic light infantry. The main notable difference betw
 
 ---
 
-##### Skirmishers
+## Skirmishers
 ![skirmisher](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/skirmisher.png)
 *Spanish regimiento de la muerte*
 
@@ -47,7 +46,7 @@ Skirmishers are elite light infantry that can be trained in limited numbers. The
 
 ---
 
-##### Grenadier
+## Grenadier
 ![grenadier](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/grenadier.png)
 *French grognards regiment*
 
@@ -63,7 +62,7 @@ Grenadiers are elite heavy infantry. They have the same firing power as line inf
 
 ---
 
-##### Voltigeur
+## Voltigeur
 ![voltigeur](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/voltigeur.png)
 *Polish elite voltigeur regiment*
 
@@ -78,7 +77,7 @@ Voltigeurs are a compromise between line infantry and light infantry. They shoot
 
 ---
 
-##### Militia
+## Militia
 ![militia](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/militia.png)
 *Austrian landwehr regiment*
 
