@@ -1,5 +1,6 @@
 ## Table of Contents
 
+* [[Home]]
 * [[Mod Highlights]]
 * [[Units Guide]]
   * [[Infantry]]
