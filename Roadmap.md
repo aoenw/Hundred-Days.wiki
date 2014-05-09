@@ -1,4 +1,4 @@
-This pages aims at explaining what are the next steps for the *Hundred Days* mod.
+This pages describes the next steps for the *Hundred Days* mod.
 
 ## AI
 AoE3 artifical intelligence is not really suited to the new mechanisms introduced by this mod. Therefore, if the mod is enjoyable in multiplayer, the same cannot be said for the singleplayer. Indeed, the computer enemy is lacking some wit. It would be nice to change this and we'll accept the help of anybody wanting to help us with this particular issue.
