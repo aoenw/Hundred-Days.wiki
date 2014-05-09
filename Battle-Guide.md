@@ -1,1 +1,1 @@
-WIP
+Formations, stances 
