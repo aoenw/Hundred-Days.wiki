@@ -130,6 +130,8 @@ Militia are often an equivalent to line infantry except that they are weaker.
 
 # Cavalry
 ##### Hussar
+![hussar](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/hussar.png)
+*Hungarian hussar regiment*
 
 Hussars represent a relentless melee cavalry. They are fast and deadly in close combat but have not much hitpoints. They are perfect to harass infantry and annihilate light infantry or artillery but will surely die if the fight lasts too long. Be sure to wait that infantry regiments have fired before charging them otherwise you'll find yourself with a bunch of dead horses.
 
@@ -148,6 +150,8 @@ Line cavalry is an alternative to the hussars. They have more hitpoints but are 
 ---
 
 ##### Uhlan
+![uhlan](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/uhlan.png)
+*Bavarian uhlan regiment*
 
 Uhlans are light cavalry units wielding lances. They are quite alike hussars in the sense that they are fast and deadly in melee combat. However, they deal less damages to infantry while being deadly to light melee cavalry such as hussars, line cavalry and themselves.
 
@@ -172,6 +176,8 @@ Lancers are fast heavy cavalry units with susbtantial hitpoints. They are partic
 ---
 
 ##### Dragoon
+![dragoon](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/dragoon.png)
+*French dragoon regiment*
 
 Dragoons represent a very versatile kind of cavalry. They can fire a carabin and are therefore useful at medium range. However, they can draw their swords if melee combat is needed. Dragoons can perform a lot of different tasks from harassing enemy units and civilians to firing volleys in line battles. Even if they have no clear specialization, they efficiently bring havoc to enemy troops.
 
@@ -185,6 +191,8 @@ Dragoons represent a very versatile kind of cavalry. They can fire a carabin and
 ---
 
 ##### Heavy Dragoon
+![heavy-dragoon](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/heavy-dragoon.png)
+*Swedish heavy dragoon regiment*
 
 Heavy dragoons represent an elite ranged heavy cavalry. As their light counterpart, they can fire carabins and can draw their sabers when in close combat. They are not as resilient and not as deadly in melee as the cuirassiers but they are more versatile and having some of them in your army will surely help you achieve victory.
 
