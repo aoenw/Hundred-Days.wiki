@@ -2,6 +2,7 @@ Welcome to the **Hundred-Days** wiki!
 
 ## Table of Contents
 
+* [[Home]]
 * [[Mod Highlights]]
 * [[Units Guide]]
   * [[Infantry]]
