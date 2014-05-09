@@ -15,7 +15,7 @@ The mod ships with only very few different horses textures. It would be better t
 ## New nations
 Some nations remain to be developed:
 
-* Ottoman & Egypt
+* Ottoman / Egypt
 * Swiss confederation
 * Denmark / Norway
 * Rhine confederacy
