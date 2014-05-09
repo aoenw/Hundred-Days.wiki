@@ -56,20 +56,32 @@ Light infantry units are fast and elite riflemen able to shoot from long distanc
 * Low hitpoints
 * Can shoot from a very long distance when prepared
 * Very high damages against infantry and dragoons
+* Fast (except when prepared)
 * Worthless in close combat (no bayonet)
 
 ##### Grenadier
-The grenadiers are elite heavy infantry. They have the same firing power as the line infantry but have a lot more hitpoints and can deal substantial damages to melee cavalry with their bayonets. They have the ability to throw a grenade when entering the battle. They are however very expensive and having a whole regiment of grenadier is quite a feat of strength.
+Grenadiers are elite heavy infantry. They have the same firing power as line infantry but have a lot more hitpoints and can deal substantial damages to melee cavalry with their bayonets. They have the ability to throw a grenade when entering the battle. They are however very expensive and having a whole regiment of grenadier is quite a feat of strength.
 
 *Summary*
 * High hitpoints
+* Cannot shoot from long distances
 * Standard damages when firing
 * High melee damages
 * Can throw grenades
 * Very expensive
 
 ##### Voltigeur
+Voltigeurs are a compromise between line infantry and light infantry. They shoot less far and are less deadly than light infantry but can shoot without having to prepare. They are particularily good to provide some efficient firepower behind line infantry columns or to harass the enemy lines with their speed and relentless attacks.
+
+*Summary*
+* Good firing damages
+* Can shoot from long distances
+* Standard melee damages
+* Fast
+* Standard hitpoints
+
 ##### Militia
+Militia are often an equivalent to line infantry except that they are weaker.
 
 ## Cavalry
 ##### Hussar
