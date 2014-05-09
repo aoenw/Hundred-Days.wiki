@@ -44,6 +44,8 @@ Please note also that each nation has different sets of units. So if you want to
 
 ## Infantry
 ##### Line Infantry
+![line infantry](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/line-infantry.png)
+
 Line infantry is the bulk of any napoleonic army and is the most basic unit you will encounter in this mod. It is available for almost every nation. It does not cost any population but is limited in number. You start with a regiment of 50 and can access up to three more regiments if you keep chosing the military way when aging up. In the end, it is possible to totalize 200 line infantry units without spending any population points.
 
 Line infantry is pretty basic however and acts more or less like cannon fodder. It can fire a musket and charge the enemy with bayonets.
