@@ -1,7 +1,5 @@
 ## Table of Contents
 
-## Table of Contents
-
 * [[Gameplay]]
 * [[Units Guide]]
 * [[Battle Guide]]
