@@ -5,7 +5,7 @@ This is the **Units Guide** section of the *Hundred Days* wiki. You can find con
 Please note also that each nation has different sets of units. So if you want to know precisely what units can a nation use, please refer to the [[Nations]] page of this wiki.
 
 # Summary
-* [Infantry](#infantry)
+* [Infantry](Units-Guide#infantry)
   * [Line Infantry](#line-infantry)
   * [Light Infantry](#light-infantry)
   * [Riflemen](#riflemen)
