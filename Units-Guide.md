@@ -255,39 +255,59 @@ Cavalry archers might seem archaic in napoleonic era but can still be really eff
 
 # Artillery
 ##### Sapper
+![sapper](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/sapper.png)
+*French sappers in front of chevaux de frise*
 
 Sappers are your army's logistic builders and engineers. They can deploy chevaux de frises on the battlefield and erect walls, gabions, keeps and other defensive structure. You can also order them to blow up enemy bases with their explosives. Also, note that they can gather wood if you do not need them for better use.
 
 ##### Cannon
+![cannon](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/cannon.png)
+*Austrian light artillery*
 
 Your first cannon can be bought in age 3 in any artillery depot. It can clear infantry lines if the gunner succeeds in aiming correctly. It can later be improved to be move around by horses and to shoot cannisters dealing great are damage. Beware enemy cavalry however, as those might easily wreck your artillery regiments.
 
 ##### Heavy artillery
+![heavy cannon](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/heavy-cannon.png)
+*Austrian heavy artillery*
 
 There are no real conceptual differences between the basic artillery and its heavy counterpart apart from their cost and power. Heavy artillery can deal massive damage to enemy troops but remains highly vulnerable to cavalry.
 
 ##### Howitzer
+![howitzer](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/howitzer.png)
+*Austrian howitzers*
 
 Howitzers are long range artillery. They are mainly used to destroy enemy buildings and ships but can also cause some chaos in enemy infantry lines.
 
 # Officer's staff
 ##### Drummer
+![drummer](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/drummer.png)
+*Russian drummers*
 
 Drummers play music throughout the battlefield. Place them next to infantry units to make them walk faster towards the enemy lines.
 
 ##### Flag Bearer
+![flag bearer](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/flag-bearer.png)
+*Russian flag bearers*
 
 Flag bearer enhance your troops morale, giving them a substantial hitpoint bonus when they stand next to their country's colors.
 
 ##### Officer
+![officer](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/officer.png)
+*Russian officers*
 
 Officers give orders to your infantry. Any infantry unit next to an officer will see its damages improved.
 
 # Civilians
 ##### Peasant
+![peasant](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/peasant.png)
+*Some peasants*
+
 Peasant are no different than AoE3 settlers. Peasants are the backbone of your economy. They can gather resources for you an build the necessary buildings you will need throughout the game.
 
 ##### Surgeon
+![surgeon](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/surgeon.png)
+*Surgeons*
+
 Surgeon can be trained in the church and can heal your units. Having some surgeons available behind your lines can surely help you keep a healthy army.
 
 # Ships
