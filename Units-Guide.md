@@ -299,7 +299,7 @@ Officers give orders to your infantry. Any infantry unit next to an officer will
 
 # Civilians
 ##### Peasant
-![peasant](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/peasant.png)
+![peasant](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/peasants.png)
 *Some peasants*
 
 Peasant are no different than AoE3 settlers. Peasants are the backbone of your economy. They can gather resources for you an build the necessary buildings you will need throughout the game.
