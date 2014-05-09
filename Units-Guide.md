@@ -1,4 +1,4 @@
-This is the **Units Guide** section of the *Hundred Days* wiki. You can find here concise information about the most common units of the mod.
+This is the **Units Guide** section of the *Hundred Days* wiki. You can find concise information about the most common units of the mod here.
 
 *Hundred Days* gathers a lot of different units and every one of them cannot be described hereafter. This page's intention is merely to describe main unit standards so one could know what to expect while playing. Indeed, most of units are variants of the ones described here.
 
