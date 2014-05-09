@@ -10,7 +10,6 @@ Hussars represent a relentless melee cavalry. They are fast and deadly in close 
 * High melee damages
 * Low hitpoints
 
----
 
 ## Line Cavalry
 ![line cavalry](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/line-cavalry.png)
@@ -18,7 +17,6 @@ Hussars represent a relentless melee cavalry. They are fast and deadly in close 
 
 Line cavalry is an alternative to the hussars. They have more hitpoints but are less offensive. This cavalry is more resilient and is more convenient to use in line battles.
 
----
 
 ## Uhlan
 ![uhlan](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/uhlan.png)
@@ -32,7 +30,6 @@ Uhlans are light cavalry units wielding lances. They are quite alike hussars in 
 * High melee damages
 * Low hitpoints
 
----
 
 ## Lancer
 ![lancer](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/lancer.png)
@@ -46,7 +43,6 @@ Lancers are fast heavy cavalry units with susbtantial hitpoints. They are partic
 * Good melee damage
 * Good hitpoints
 
----
 
 ## Dragoon
 ![dragoon](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/dragoon.png)
@@ -61,7 +57,6 @@ Dragoons represent a very versatile kind of cavalry. They can fire a carabin and
 * Standard melee damage
 * Standard hitpoints
 
----
 
 ## Heavy Dragoon
 ![heavy-dragoon](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/heavy-dragoon.png)
@@ -76,7 +71,6 @@ Heavy dragoons represent an elite ranged heavy cavalry. As their light counterpa
 * Good melee damage
 * Good hitpoints
 
----
 
 ## Chasseur a Cheval
 ![chasseur a cheval](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/chasseur-cheval.png)
@@ -92,7 +86,6 @@ Chasseurs a cheval can be seen as mounted skirmisher. They can shoot as far as l
 * Low melee damage
 * Low hitpoints
 
----
 
 ## Cuirassier
 ![cuirassier](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/cuirassier.png)
@@ -106,7 +99,6 @@ Cuirassiers represent the elite heavy cavalry of the game. They are slow but dea
 * Very good melee damage
 * Very good hitpoints
 
----
 
 ## Cavalry Archer
 ![cavalry archer](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/cavalry-archer.png)
