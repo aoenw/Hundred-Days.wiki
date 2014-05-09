@@ -1,1 +1,0 @@
-![header](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/footer.png)
