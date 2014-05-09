@@ -144,6 +144,8 @@ Hussars represent a relentless melee cavalry. They are fast and deadly in close 
 ---
 
 ##### Line Cavalry
+![line cavalry](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/line-cavalry.png)
+*Spanish line cavalry regiment*
 
 Line cavalry is an alternative to the hussars. They have more hitpoints but are less offensive. This cavalry is more resilient and is more convenient to use in line battles.
 
@@ -164,6 +166,8 @@ Uhlans are light cavalry units wielding lances. They are quite alike hussars in 
 ---
 
 ##### Lancer
+![lancer](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/lancer.png)
+*Polish Vistula lancer regiment*
 
 Lancers are fast heavy cavalry units with susbtantial hitpoints. They are particulary good against heavy cavalry such as cuirassiers and heavy dragoons. They are also good to destroy enemy artillery.
 
@@ -206,6 +210,8 @@ Heavy dragoons represent an elite ranged heavy cavalry. As their light counterpa
 ---
 
 ##### Chasseur a Cheval
+![chasseur a cheval](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/chasseur-cheval.png)
+*Spanish chasseur à cheval regiment*
 
 Chasseurs a cheval can be seen as mounted skirmisher. They can shoot as far as light infantry and are therefore deadly to any infantry. They can defend defend themselves with a sword in melee but will not be a match for any other unit. They are not particulary good against cavalry but they are fast and perfect for harassing the enemy.
 
@@ -220,6 +226,8 @@ Chasseurs a cheval can be seen as mounted skirmisher. They can shoot as far as l
 ---
 
 ##### Cuirassier
+![cuirassier](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/cuirassier.png)
+*Polish cuirassier regiment*
 
 Cuirassiers represent the elite heavy cavalry of the game. They are slow but deal great amount of damages in melee and are really hard to kill. A small group of cuirassier, if well organized, can easily massacre whole infantry regiments.
 
@@ -232,6 +240,8 @@ Cuirassiers represent the elite heavy cavalry of the game. They are slow but dea
 ---
 
 ##### Cavalry Archer
+![cavalry archer](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/cavalry-archer.png)
+*Russian Baskir cavalry regiment*
 
 Cavalry archers might seem archaic in napoleonic era but can still be really efficient on the battlefield. They are swift and can fire faster than musket wielders. They are perfect for hit and run. They are also useful to counter other light cavalry.
 
