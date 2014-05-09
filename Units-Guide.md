@@ -64,7 +64,7 @@ Line infantry is pretty basic however and acts more or less like cannon fodder. 
 ![light infantry](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/light-infantry.png)
 *Austrian elite light infantry regiment*
 
-Light infantry units are fast and elite riflemen able to shoot from long distances. They are deadly againsy most of other infantry units. They are therefore a unit of choice when dealing with fierce grenadiers. However, their power comes with the inconvient of having to take position before firing efficiently. Indeed, unprepared light infantry is worth basic line infantry and one has to order them to take position before they can aim correctly and deal great amounts of damages to enemy units. Note also that prepared light infantry moves at a slower pace.
+Light infantry units are fast and elite riflemen able to shoot from long distances. They are deadly against most of other infantry units. They are therefore a unit of choice when dealing with fierce grenadiers. However, their power comes with the inconvient of having to take position before firing efficiently. Indeed, unprepared light infantry is worth basic line infantry and one has to order them to take position before they can aim correctly and deal great amounts of damages to enemy units. Note also that prepared light infantry moves at a slower pace.
 
 *Summary*
 * Low hitpoints
@@ -154,6 +154,15 @@ Uhlans are light cavalry units wielding lances. They are quite alike hussars in 
 * Low hitpoints
 
 ##### Lancer
+
+Lancers are fast heavy cavalry units with susbtantial hitpoints. They are particulary good against heavy cavalry such as cuirassiers and heavy dragoons. They are also good to destroy enemy artillery.
+
+*Summary*
+* Heavy cavalry
+* Fast
+* Good melee damages
+* Good hitpoints
+
 ##### Dragoon
 
 Dragoons represent a very versatile kind of cavalry. They can fire a carabin and are therefore useful at medium range. However, they can draw their swords if melee combat is needed. Dragoons can perform a lot of different tasks from harassing enemy units and civilians to firing volleys in line battles. Even if they have no clear specialization, they efficiently bring havoc to enemy troops.
