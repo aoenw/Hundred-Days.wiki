@@ -19,4 +19,4 @@ Some nations remain to be developed:
 * Swiss confederation
 * Denmark / Norway
 * Rhine confederacy
-* 
+* Italy / Naples
