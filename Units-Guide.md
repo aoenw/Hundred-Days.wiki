@@ -38,7 +38,9 @@ This is the **Units Guide** section of the *Hundred Days* wiki. You can find her
 
 ## Infantry
 ##### Line Infantry
-Line infantry is the bulk of any napoleonic army. pop basics
+Line infantry is the bulk of any napoleonic army and is the most basic unit you will encounter in this mod. It is available for almost every nation.
+
+pop basics
 
 ##### Light Infantry
 ##### Grenadier
