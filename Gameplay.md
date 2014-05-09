@@ -1,6 +1,8 @@
 Welcome into the **Gameplay** section of the *Hundred Days* mod. You can find here a concise guide explaining the mechanisms of the mod.
 
-### Major gameplay changes over AoE3
+## Summary
+
+## Major gameplay changes over AoE3
 ##### Realistic units
 Units walk and shoot slower than in vanilla AoE3. Moreover, they can miss their shots from time to time. Same thing also apply for artillery. So do not expect your cannons to hit their target every time.
 
@@ -14,7 +16,7 @@ Forget AoE3 warfare when big and ugly formations of units could win the day. *Hu
 
 ##### Back to AoE2 farms
 
-### Major graphics & aesthetic improvements over AoE3
+## Major graphics & aesthetic improvements over AoE3
 
 ##### Textures
 
@@ -28,8 +30,8 @@ Corpses won't disappear right after the unit is killed. Furthermore, battles and
 ##### Enhanced smoke
 Muzzle smoke takes longer to disappear and is denser. The battlefield is filled by smoke every time your regiments shoot at the enemy.
 
-### Aging up
+## Aging up
 
-### The Homecity System
+## The Homecity System
 
-### Maps random spots
+## Maps random spots
