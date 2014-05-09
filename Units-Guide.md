@@ -18,9 +18,23 @@ This is the **Units Guide** section of the *Hundred Days* wiki. You can find her
   * [Cuirassier](#cuirassier)
   * [Cavalry Archer](#cavalry-archer)
 * [Artillery](#artillery)
+  * [Sapper](#sapper)
+  * [Cannon](#cannon)
+  * [Heavy Cannon](#heavy-cannon)
+  * [Howitzer](#howitzer)
 * [Officer's staff](#officers-staff)
+  * [Drummer](#drummer)
+  * [Flag Bearer](#flag-bearer)
+  * [Officer](#officer)
 * [Civilians](#civilians)
+  * [Peasant](#peasant)
+  * [Surgeon](#surgeon)
 * [Ships](#ships)
+  * [Fishing Boat](#fishing-boat)
+  * [Privateer](#privateer)
+  * [Galleon](#galleon)
+  * [Frigate](#frigate)
+  * [Monitor](#monitor)
 
 ## Infantry
 ##### Line Infantry
