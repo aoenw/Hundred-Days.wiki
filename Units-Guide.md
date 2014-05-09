@@ -256,7 +256,7 @@ Cavalry archers might seem archaic in napoleonic era but can still be really eff
 # Artillery
 ##### Sapper
 
-Sappers are your army's logistic builders and engineers. They can deploy chevaux de frises on the battlefield, walls, gabions, keeps and other defensive structure. You can also order them to blow up enemy bases with their explosives. Also, note that they can gather wood if you do not need them for better use.
+Sappers are your army's logistic builders and engineers. They can deploy chevaux de frises on the battlefield and erect walls, gabions, keeps and other defensive structure. You can also order them to blow up enemy bases with their explosives. Also, note that they can gather wood if you do not need them for better use.
 
 ##### Cannon
 
