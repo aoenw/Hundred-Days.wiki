@@ -2,6 +2,12 @@
 
 * [[Mod Highlights]]
 * [[Units Guide]]
+  * [[Infantry]]
+  * [[Cavalry]]
+  * [[Artillery]]
+  * [[Officer's staff]]
+  * [[Civilians]]
+  * [[Ships]]
 * [[Battle Guide]]
 * [[Nations]]
   * [[French Empire]]
