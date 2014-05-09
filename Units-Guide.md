@@ -58,6 +58,8 @@ Line infantry is pretty basic however and acts more or less like cannon fodder. 
 * Cheap and does not cost population
 * Useful in number due to deadly musket volleys
 
+---
+
 ##### Light Infantry
 ![light infantry](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/light-infantry.png)
 *Austrian elite light infantry regiment*
@@ -71,17 +73,23 @@ Light infantry units are fast and elite riflemen able to shoot from long distanc
 * Fast (except when prepared)
 * Worthless in close combat (no bayonet)
 
+---
+
 ##### Riflemen
 ![riflemen](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/riflemen.png)
 *British riflemen regiment*
 
 Riflemen are a variant of basic light infantry. The main notable difference between their parent unit is that riflemen are able to shoot from a long distance even unprepared (with lower damages obviously).
 
+---
+
 ##### Skirmishers
 ![skirmisher](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/skirmisher.png)
 *Spanish regimiento de la muerte*
 
 Skirmishers are elite light infantry that can be trained in limited numbers. They often can use stealth to hide from the enemy units.
+
+---
 
 ##### Grenadier
 ![grenadier](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/grenadier.png)
@@ -97,6 +105,8 @@ Grenadiers are elite heavy infantry. They have the same firing power as line inf
 * Can throw grenades
 * Very expensive
 
+---
+
 ##### Voltigeur
 ![voltigeur](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/voltigeur.png)
 *Polish elite voltigeur regiment*
@@ -109,6 +119,8 @@ Voltigeurs are a compromise between line infantry and light infantry. They shoot
 * Standard melee damages
 * Fast
 * Standard hitpoints
+
+---
 
 ##### Militia
 ![militia](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/militia.png)
