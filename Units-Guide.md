@@ -38,6 +38,8 @@ This is the **Units Guide** section of the *Hundred Days* wiki. You can find her
 
 ## Infantry
 ##### Line Infantry
+Line infantry is the bulk of any napoleonic army. pop basics
+
 ##### Light Infantry
 ##### Grenadier
 ##### Voltigeur
