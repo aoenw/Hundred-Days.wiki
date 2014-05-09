@@ -9,13 +9,39 @@ This is the **Units Guide** section of the *Hundred Days* wiki. You can find her
 * [Ships](#ships)
 
 ## Infantry
+##### Line Infantry
+##### Light Infantry
+##### Grenadier
+##### Voltigeur
+##### Militia
 
 ## Cavalry
+##### Hussar
+##### Uhlan
+##### Dragoon
+##### Heavy Dragoon
+##### Cuirassier
+##### Elite Cuirassier
+##### Cavalry Archer
 
 ## Artillery
+##### Sapper
+##### Cannon
+##### Heavy artillery
+##### Howitzer
 
 ## Officer's staff
+##### Drummer
+##### Flag Bearer
+##### Officer
 
 ## Civilians
+##### Peasant
+##### Surgeon
 
 ## Ships
+##### Fishing Boat
+##### Privateer
+##### Galleon
+##### Frigate
+##### Monitor
