@@ -7,7 +7,7 @@ Welcome into the **Mod Highlights** section of the *Hundred Days* mod. You can f
 Units walk and shoot slower than in vanilla AoE3. Moreover, they can miss their shots from time to time. Same thing also apply for artillery. So do not expect your cannons to hit their target every time.
 
 ##### Deadly muskets
-Muskets sometimes kill any unit instantly. So do not make the mistake to think your mighty cuirassier regiment can charge over two badly equipped line infantry regiments without taking some gruesome casualities . One hundred units firing a volley is not something to be taken lightly.
+Muskets sometimes kill any unit instantly. So do not make the mistake to think your mighty cuirassier regiment can charge mindlessly over two unskilled line infantry regiments without taking some gruesome casualities . One hundred units firing a volley is not something to be taken lightly.
 
 ##### Micromanagement
 Forget AoE3 warfare when big and ugly formations of units could win the day. *Hundred Days* require a lot more of unit micromanagement. Position your units poorly and your enemy's well organized volleys will seal your destiny.
