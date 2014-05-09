@@ -50,7 +50,17 @@ Line infantry is pretty basic however and acts more or less like cannon fodder. 
 * Useful in number due to deadly musket volleys
 
 ##### Light Infantry
+Light infantry units are fast elite riflemen able to shoot from long distances and are deadly agains most of other infantry units. They are a unit of choice when dealing with fierce grenadiers. However, their power comes with the inconvient of having to take position before firing efficiently. Indeed, unprepared light infantry is worth basic line infantry and one has to order them to take position before they can aim correctly and deal great amounts of damages to enemy's units. However, note that light infantry into position moves at a drastically slower pace.
+
+*Summary*
+* Low hitpoints
+* Can shoot from a very long distance when prepared
+* Very high damages against infantry and dragoons
+* Worthless in close combat (no bayonet)
+
 ##### Grenadier
+Heavy infantry
+
 ##### Voltigeur
 ##### Militia
 
