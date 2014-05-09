@@ -1,9 +1,14 @@
 This is the **Units Guide** section of the *Hundred Days* wiki. You can find here concise information about the most common units of the mod.
 
+*Hundred Days* gathers a lot of different units and every one of them cannot be described hereafter. This page's intention is merely to describe main unit standards so one could know what to expect while playing. Indeed, most of units are variants of the ones described here.
+
+Please note also that each nation has different sets of units. So if you want to know precisely what units can a nation use, please refer to the [[Nations]] page of this wiki.
+
 ## Summary
 * [Infantry](#infantry)
   * [Line Infantry](#line-infantry)
   * [Light Infantry](#light-infantry)
+  * [Riflemen](#riflemen)
   * [Grenadier](#grenadier)
   * [Voltigeur](#voltigeur)
   * [Militia](#militia)
@@ -58,6 +63,12 @@ Light infantry units are fast and elite riflemen able to shoot from long distanc
 * Very high damages against infantry and dragoons
 * Fast (except when prepared)
 * Worthless in close combat (no bayonet)
+
+##### Riflemen
+Riflemen are a variant of basic light infantry. The main notable difference between their parent unit is that riflemen are able to shoot from a long distance even unprepared (with lower damages obviously).
+
+##### Skirmishers
+Skirmishers are elite light infantry that can be trained in limited numbers. They often can use stealth to hide from the enemy units.
 
 ##### Grenadier
 Grenadiers are elite heavy infantry. They have the same firing power as line infantry but have a lot more hitpoints and can deal substantial damages to melee cavalry with their bayonets. They have the ability to throw a grenade when entering the battle. They are however very expensive and having a whole regiment of grenadier is quite a feat of strength.
