@@ -59,6 +59,9 @@ Line infantry is pretty basic however and acts more or less like cannon fodder. 
 * Useful in number due to deadly musket volleys
 
 ##### Light Infantry
+![light infantry](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/light-infantry.png)
+*Austrian elite light infantry regiment*
+
 Light infantry units are fast and elite riflemen able to shoot from long distances. They are deadly againsy most of other infantry units. They are therefore a unit of choice when dealing with fierce grenadiers. However, their power comes with the inconvient of having to take position before firing efficiently. Indeed, unprepared light infantry is worth basic line infantry and one has to order them to take position before they can aim correctly and deal great amounts of damages to enemy units. Note also that prepared light infantry moves at a slower pace.
 
 *Summary*
@@ -69,12 +72,21 @@ Light infantry units are fast and elite riflemen able to shoot from long distanc
 * Worthless in close combat (no bayonet)
 
 ##### Riflemen
+![riflemen](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/riflemen.png)
+*British riflemen regiment*
+
 Riflemen are a variant of basic light infantry. The main notable difference between their parent unit is that riflemen are able to shoot from a long distance even unprepared (with lower damages obviously).
 
 ##### Skirmishers
+![skirmisher](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/skirmisher.png)
+*Spanish regimiento de la muerte*
+
 Skirmishers are elite light infantry that can be trained in limited numbers. They often can use stealth to hide from the enemy units.
 
 ##### Grenadier
+![grenadier](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/grenadier.png)
+*French grognards regiment*
+
 Grenadiers are elite heavy infantry. They have the same firing power as line infantry but have a lot more hitpoints and can deal substantial damages to melee cavalry with their bayonets. They have the ability to throw a grenade when entering the battle. They are however very expensive and having a whole regiment of grenadier is quite a feat of strength.
 
 *Summary*
@@ -86,6 +98,9 @@ Grenadiers are elite heavy infantry. They have the same firing power as line inf
 * Very expensive
 
 ##### Voltigeur
+![voltigeur](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/voltigeur.png)
+*Polish elite voltigeur regiment*
+
 Voltigeurs are a compromise between line infantry and light infantry. They shoot less far and are less deadly than light infantry but can shoot without having to prepare. They are particularily good to provide some efficient firepower behind line infantry columns or to harass the enemy lines with their speed and relentless attacks.
 
 *Summary*
@@ -96,6 +111,9 @@ Voltigeurs are a compromise between line infantry and light infantry. They shoot
 * Standard hitpoints
 
 ##### Militia
+![militia](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/militia.png)
+*Austrian landwehr regiment*
+
 Militia are often an equivalent to line infantry except that they are weaker.
 
 ## Cavalry
