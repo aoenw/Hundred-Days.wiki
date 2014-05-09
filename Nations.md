@@ -1,1 +1,12 @@
-WIP
+## Summary
+* [[French Empire]]
+* [[United Kingdom]]
+* [[Archduchy of Austria]]
+* [[Kingdom of Prussia]]
+* [[Russian Empire]]
+* [[Kingdom of Spain]]
+* [[Kingdom of Portugal]]
+* [[Duchy of Warsaw]]
+* [[Kingdom of Bavaria]]
+* [[Swedish Kingdom]]
+* [[United Provinces]]
