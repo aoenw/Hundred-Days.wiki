@@ -2,7 +2,21 @@ This is the **Units Guide** section of the *Hundred Days* wiki. You can find her
 
 ## Summary
 * [Infantry](#infantry)
+  * [Line Infantry](#line-infantry)
+  * [Light Infantry](#light-infantry)
+  * [Grenadier](#grenadier)
+  * [Voltigeur](#voltigeur)
+  * [Militia](#militia)
 * [Cavalry](#cavalry)
+  * [Hussar](#hussar)
+  * [Line Cavalry](#line-cavalry)
+  * [Uhlan](#uhlan)
+  * [Lancer](#lancer)
+  * [Dragoon](#dragoon)
+  * [Heavy Dragoon](#heavy-dragoon)
+  * [Chasseur a cheval](#chasseur-a-cheval)
+  * [Cuirassier](#cuirassier)
+  * [Cavalry Archer](#cavalry-archer)
 * [Artillery](#artillery)
 * [Officer's staff](#officers-staff)
 * [Civilians](#civilians)
@@ -17,11 +31,13 @@ This is the **Units Guide** section of the *Hundred Days* wiki. You can find her
 
 ## Cavalry
 ##### Hussar
+##### Line Cavalry
 ##### Uhlan
+##### Lancer
 ##### Dragoon
 ##### Heavy Dragoon
+##### Chasseur a Cheval
 ##### Cuirassier
-##### Elite Cuirassier
 ##### Cavalry Archer
 
 ## Artillery
