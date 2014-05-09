@@ -13,6 +13,7 @@ Line infantry is pretty basic however and acts more or less like cannon fodder. 
 * Cheap and does not cost population
 * Useful in number due to deadly musket volleys
 
+
 ## Light Infantry
 ![light infantry](https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/units/light-infantry.png)
 *Austrian elite light infantry regiment*
