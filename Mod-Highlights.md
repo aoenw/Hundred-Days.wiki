@@ -13,6 +13,7 @@ Muskets sometimes kill any unit instantly. So do not make the mistake to think y
 Forget AoE3 warfare when big and ugly formations of units could win the day. *Hundred Days* require a lot more of unit micromanagement. Position your units poorly and your enemy's well organized volleys will seal your destiny.
 
 ##### Population
+Standard population limit is set to 250 in *Hundred Days*. Moreover, infantry costs 1 pop, cavalry 2 and artillery 3 while, in the meantime, basic line infantry is limited to regiments but does not cost any population. Battles are therefore more populated than in vanilla AoE3.
 
 ##### Back to AoE2 farms
 
