@@ -255,8 +255,17 @@ Cavalry archers might seem archaic in napoleonic era but can still be really eff
 
 # Artillery
 ##### Sapper
+
+Sappers are your army's logistic builders and engineers. They can deploy chevaux de frises on the battlefield, walls, gabions, keeps and other defensive structure. You can also order them to blow up enemy bases with their explosives. Also, note that they can gather wood if you do not need them for better use.
+
 ##### Cannon
+
+Your first cannon can be bought in age 3 in any artillery depot. It can clear infantry lines if the gunner succeeds in aiming correctly. It can later be improved to be move around by horses and to shoot cannisters dealing great are damage. Beware enemy cavalry however, as those might easily wreck your artillery regiments.
+
 ##### Heavy artillery
+
+There are no real conceptual differences between the basic artillery and its heavy counterpart apart from their cost and power. Heavy artillery can deal massive damage to enemy troops but remains highly vulnerable to cavalry.
+
 ##### Howitzer
 
 # Officer's staff
