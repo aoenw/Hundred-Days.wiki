@@ -1,4 +1,4 @@
-Welcome into the **Gameplay** section of the *Hundred Days* mod. You can find here a concise guide explaining the mechanisms of the mod.
+Welcome into the **Mod Highlights** section of the *Hundred Days* mod. You can find here a concise guide explaining the features and mechanisms of the mod.
 
 ## Summary
 
