@@ -7,10 +7,10 @@ Welcome into the **Mod Highlights** section of the *Hundred Days* mod. You can f
 
 ## Major gameplay changes
 ##### Realistic units
-Units walk and shoot slower than in vanilla AoE3. Moreover, they can miss their shots from time to time. Same thing also apply for artillery. So do not expect your cannons to hit their target every time.
+Units walk and shoot slower than in vanilla AoE3. Moreover, they can miss their shots from time to time. The same thing also applies to artillery, so do not expect your cannons to hit their targets every time.
 
 ##### Deadly muskets
-Muskets sometimes kill any unit instantly. So do not make the mistake to think your mighty cuirassier regiment can charge mindlessly over two unskilled line infantry regiments without taking some gruesome casualities . One hundred units firing a volley is not something to be taken lightly.
+Muskets sometimes kill any unit instantly. You should therefore think twice before having your mighty curassier regiment charge mindlessly two line infantry regiments. You might well encounter gruesome casualties. One hundred units firing a volley is not something to be taken lightly.
 
 ##### Micromanagement
 Forget AoE3 warfare when big and ugly formations of units could win the day. *Hundred Days* require a lot more of unit micromanagement. Position your units poorly and your enemy's well organized volleys will seal your fate.
@@ -50,7 +50,7 @@ Muzzle smoke takes longer to disappear and is denser. The battlefield is filled 
 ## The Homecity System
 AoE3 homecity system has completely been revamped to fit the gameplay we wanted for the mod. Indeed, it is no longer possible to customize your homecity and the mods provides a single homecity for each of the nations for you.
 
-Instead, each nations ships with three different strategies, each represented by a homecity deck. Those strategies are really important since they will give you access to new units and orientate drastically the game. I.e. usually, when you start the game, you only have access to line infantry, the basic and most frail unit of the game. Therefore, the only way for you to unlock new units is to battle, earn experience and then deploy new kinds of unit through your homecity.
+Instead, each nations ships with three different strategies, each represented by a homecity deck. Those strategies are crucial as they will grant you access to specific new units and drastically shape your game. I.e. usually, when you start the game, you only have access to line infantry, the basic and most frail unit of the game. Therefore, the only way for you to unlock new units is to battle, earn experience and then deploy new kinds of unit through your homecity.
 
 If you have played *Company of Heroes*, the system might feel more familiar to you since it looks quite like this game's doctrine system.
 
