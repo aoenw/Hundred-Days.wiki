@@ -2,7 +2,7 @@ Welcome into the **Mod Highlights** section of the *Hundred Days* mod. You can f
 
 ## Summary
 * [Major gameplay changes](#major-gameplay-changes)
-* [Graphics & aesthetic improvements](#graphics-aesthetic-improvements)
+* [Graphics & aesthetic improvements](#graphics--aesthetic-improvements)
 * [The Homecity System](#the-homecity-system)
 
 ## Major gameplay changes
@@ -19,10 +19,10 @@ Forget AoE3 warfare when big and ugly formations of units could win the day. *Hu
 Standard population limit is set to 250 in *Hundred Days*. Moreover, infantry costs 1 pop, cavalry 2 and artillery 3 while, in the meantime, basic line infantry is limited to regiments but does not cost any population. Battles are therefore more populated than in vanilla AoE3.
 
 ##### Farms
-No more mills enabling 10 settlers to work. You have to build fields around your mills like in the ancient AoE2 times.
+No more mills where 10 settlers can work at the same time. You have to build fields around your mills like in the ancient AoE2 times.
 
 ##### Map random spots
-native drop
+The native settlements do not make any sense in a napoleonic context. Rather, the mods' maps now spawns randoms points of interests such as capturable farms, supply depots and other defensive structures.
 
 ##### Aging up
 The politician system has been dropped in favor of a simpler system. Each time you will age up you will have to make a important choice: do you want to improve your town's economy or your army's efficiency. This choice between economy and military is not to be taken lightly as it might really influence the game's outcome.
