@@ -9,6 +9,7 @@ Please note also that each nation has different sets of units. So if you want to
   * [Line Infantry](#line-infantry)
   * [Light Infantry](#light-infantry)
   * [Riflemen](#riflemen)
+  * [Skirmisher](#skirmisher)
   * [Grenadier](#grenadier)
   * [Voltigeur](#voltigeur)
   * [Militia](#militia)
