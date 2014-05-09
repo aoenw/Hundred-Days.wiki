@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [[Gameplay]]
+* [[Mod Highlights]]
 * [[Units Guide]]
 * [[Battle Guide]]
 * [[Nations]]
