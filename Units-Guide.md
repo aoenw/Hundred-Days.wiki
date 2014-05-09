@@ -134,7 +134,7 @@ Militia are often an equivalent to line infantry except that they are weaker.
 Hussars represent a relentless melee cavalry. They are fast and deadly in close combat but have not much hitpoints. They are perfect to harass infantry and annihilate light infantry or artillery but will surely die if the fight lasts too long. Be sure to wait that infantry regiments have fired before charging them otherwise you'll find yourself with a bunch of dead horses.
 
 *Summary*
-* Light cavalry
+* Light melee cavalry
 * Fast
 * High melee damages
 * Low hitpoints
@@ -144,13 +144,22 @@ Hussars represent a relentless melee cavalry. They are fast and deadly in close 
 Line cavalry is an alternative to the hussars. They have more hitpoints but are less offensive. This cavalry is more resilient and is more convenient to use in line battles.
 
 ##### Uhlan
+
+Uhlans are light cavalry units wielding lances. They are quite alike hussars in the sense that they are fast and deadly in melee combat. However, they deal less damages to infantry while being deadly to light melee cavalry such as hussars, line cavalry and themselves.
+
+*Summary*
+* Light melee cavalry
+* Fast
+* High melee damages
+* Low hitpoints
+
 ##### Lancer
 ##### Dragoon
 
-Dragoons represent a very versatile kind of cavalry. They can fire a carabin and are therefore useful at medium range. However, they can draw their swords if melee combat is needed. Dragoons can perform a lot of different tasks from harassing enemy units and civilian to volleys in line battles. So even if they have no clear specialization, they efficiently bring havoc to enemy troops.
+Dragoons represent a very versatile kind of cavalry. They can fire a carabin and are therefore useful at medium range. However, they can draw their swords if melee combat is needed. Dragoons can perform a lot of different tasks from harassing enemy units and civilians to firing volleys in line battles. Even if they have no clear specialization, they efficiently bring havoc to enemy troops.
 
 *Summary*
-* Light cavalry
+* Light ranged cavalry
 * Fast
 * Can shoot (from a short distance)
 * Standard melee damage
