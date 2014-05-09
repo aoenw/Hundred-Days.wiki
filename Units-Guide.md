@@ -5,14 +5,14 @@ This is the **Units Guide** section of the *Hundred Days* wiki. You can find con
 Please note also that each nation has different sets of units. So if you want to know precisely what units can a nation use, please refer to the [[Nations]] page of this wiki.
 
 # Summary
-* [Infantry](Units-Guide#infantry)
-  * [Line Infantry](Units-Guide#line-infantry)
-  * [Light Infantry](Units-Guide#light-infantry)
-  * [Riflemen](Units-Guide#riflemen)
-  * [Skirmisher](Units-Guide#skirmisher)
-  * [Grenadier](Units-Guide#grenadier)
-  * [Voltigeur](Units-Guide#voltigeur)
-  * [Militia](Units-Guide#militia)
+* [Infantry](Infantry)
+  * [Line Infantry](Infantry#line-infantry)
+  * [Light Infantry](Infantry#light-infantry)
+  * [Riflemen](Infantry#riflemen)
+  * [Skirmisher](Infantry#skirmisher)
+  * [Grenadier](Infantry#grenadier)
+  * [Voltigeur](Infantry#voltigeur)
+  * [Militia](Infantry#militia)
 * [Cavalry](Units-Guide#cavalry)
   * [Hussar](Units-Guide#hussar)
   * [Line Cavalry](Units-Guide#line-cavalry)
