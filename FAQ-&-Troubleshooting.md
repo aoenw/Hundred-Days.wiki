@@ -2,11 +2,11 @@ Welcome to the **FAQ & Troubleshooting** section of the *Hundred Days* mod wiki.
 
 ## Summary
 
-#### [Misc](#misc)
+#### Misc
 * [Why is this mod named "Hundred Days"?](#why-is-this-mod-named-hundred-days)
 * [Aren't this mod the same as the *Napoleonic Era* one?](#arent-this-mod-the-same-as-the-napoleonic-era-one)
 
-#### [Gameplay](#gameplay)
+#### Gameplay
 * [Why the hell my infantry won't form nice lines?](#why-the-hell-my-infantry-wont-form-nice-lines)
 
 
