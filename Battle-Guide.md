@@ -1,1 +1,1 @@
-Formations, stances, broadsides
+Formations, stances, broadsides, attack zone, dress up lines
