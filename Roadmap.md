@@ -20,3 +20,4 @@ Some nations remain to be developed:
 * Denmark / Norway
 * Rhine confederacy
 * Italy / Naples
+* Belgium (this one needs to be finished)
