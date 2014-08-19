@@ -21,7 +21,7 @@ Not at all. The *Napoleonic Era* mod aims at improving vanilla AoE3 experience b
 
 *Hundred Days*, on the contrary, is a total conversion mod. So, apart from the game engine and the game original material and gameplay, you won't find plain AoE3 but rather a really different version of it.
 
-Moreover, if *Napoleonic Era* does indeed adds some napoleonic units to the game, *Hundred Days* focus solely on the napoleonic period. Don't expect to find crossbows or shield & sword units in *Hundred Days*.
+Moreover, if *Napoleonic Era* does indeed adds some napoleonic units to the game, *Hundred Days* focuses solely on the napoleonic period. Don't expect to find crossbows or shield & sword units in *Hundred Days*.
 
 ## Gameplay
 ##### Why the hell my infantry won't form nice lines?
