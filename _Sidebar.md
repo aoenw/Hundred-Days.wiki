@@ -1,7 +1,7 @@
 ## Table of Contents
 
 * [[Home]]
-* [[Installation]]
+* [[Installation Notes]]
 * [[Mod Highlights]]
 * [[Units Guide]]
   * [[Infantry]]
