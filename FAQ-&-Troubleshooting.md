@@ -28,4 +28,4 @@ Moreover, if *Napoleonic Era* does indeed adds some napoleonic units to the game
 
 AoE3's game engine is bit strange and is not completely finished. As such, for some odd reason, it is not possible to change units' default formation. This means that every unit, even if stated otherwise by the interface, comes into the game assuming the default formation and not the line one. To fix this, just re-click the line formation icon.
 
-Note also that in a group of unit, if only one unit has assumes the default formation, every other will do so because the default formation takes over the other ones. So, for convenience, select your infantry per group and change its formation then so you won't have strange formation issues.
+Note also that in a group of unit, if only one unit assumes the default formation, every other will do so because the default formation takes over the other ones. So, for convenience, select your infantry per group and change its formation then so you won't have strange formation issues.
