@@ -5,6 +5,7 @@ Welcome to the **Hundred-Days** wiki!
 * [[Home]]
 * [[Installation Notes]]
 * [[Mod Highlights]]
+* [[Buildings]]
 * [[Units Guide]]
   * [[Infantry]]
   * [[Cavalry]]
