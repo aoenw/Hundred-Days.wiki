@@ -2,7 +2,7 @@ You'll find in this page a list of the mod's most common building and what they 
 
 ## Summary
 
-* [Town center](town-center)
+* [Town center](Buildings#town-center)
 
 ## Town center
 
