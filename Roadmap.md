@@ -21,3 +21,6 @@ Some nations remain to be developed:
 * Rhine confederacy
 * Italy / Naples
 * Belgium (this one needs to be finished)
+
+## New game mode
+A new game mode focusing on quick battles and dropping the economic side of the game altogether.
