@@ -1,5 +1,9 @@
 You'll find in this page a list of the mod's most common building and what they enable you to do.
 
+## Summary
+
+* [Town center](town-center)
+
 ## Town center
 
 An AoE classic. Gives 10 pop. Trains peasants, receives homecity's shipments, progress through ages, recruit militia etc.
