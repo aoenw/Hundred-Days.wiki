@@ -9,7 +9,6 @@ You'll find in this page a list of the mod's most common building and what they 
 * [Shipyard](Buildings#shipyard)
 * [Mill](Buildings#mill)
 * [Field](Buildings#field)
-
 * [Barracks](Buildings#barracks)
 * [Stable](Buildings#stable)
 * [Church](Buildings#church)
