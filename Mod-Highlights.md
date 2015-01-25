@@ -52,12 +52,12 @@ Muzzle smoke takes longer to disappear and is denser. The battlefield is filled 
 ## The Homecity System
 AoE3 homecity system has completely been revamped to fit the gameplay we wanted for the mod. Indeed, it is no longer possible to customize your homecity and the mods provides a single homecity for each of the nations for you.
 
-Instead, each nations ships with three different strategies, each represented by a homecity deck. Those strategies are crucial as they will grant you access to specific new units and drastically shape your game. I.e. usually, when you start the game, you only have access to line infantry, the basic and most frail unit of the game. Therefore, the only way for you to unlock new units is to battle, earn experience and then deploy new kinds of unit through your homecity.
+Instead, each nations ships with three different tactics, each represented by a homecity deck. Those tactics are crucial as they will grant you access to specific new units and drastically shape your game. I.e. usually, when you start the game, you only have access to line infantry, the basic and most frail unit of the game. Therefore, the only way for you to unlock new units is to battle, earn experience and then deploy new kinds of unit through your homecity.
 
 If you have played *Company of Heroes*, the system might feel more familiar to you since it looks quite like this game's doctrine system.
 
 ##### Example
-The French Empire has three different strategies:
+The French Empire has three different tactics:
 * **The Imperial Guard** (few resources at the beginning of the game and late units unlocking but the best endgame of the mod thanks to the imperial guard regiments).
 * **The Foreign Legions** (regiments which does not count into your population can be sent quickly by the homecity to assist you like the Polish Vistula one).
 * **Specialized Regiments** (abandon access to basic units available ordinarily by every nations to earn some really specialized regiments, harder to play but very rewarding if used correctly).
