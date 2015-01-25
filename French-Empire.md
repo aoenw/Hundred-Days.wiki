@@ -40,7 +40,7 @@ Access the mod's most powerful units at the end of the game at the price of a so
 
 ### Specialized regiments
 
-Bet on some over-specialized units to dazzle your opponent. Risky but paying if you know what you are doing.
+Bet on some uncommon units to dazzle your opponent. Risky but paying if you know what you are doing.
 
 *Units*
 
