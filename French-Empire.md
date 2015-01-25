@@ -2,4 +2,32 @@
   <img src="https://raw.githubusercontent.com/aoenw/Hundred-Days/master/docs/img/flags/french.jpg">
 </p>
 
-**Ruler**: Napoleon Bonaparte
+## Ruler
+
+Napoleon Bonaparte
+
+## Tactics
+
+### Foreign Legions
+
+Recruit some powerful legions from your homecity that won't count into your population.
+
+*Units*
+
+* Line infantry, Light infantry, Grenadier
+* Dragoon, Lancer, Cuirassier
+* Cannon, Howitzer
+
+*Special*
+
+* **Regiment de la Tour d'Auvergne**: A special regiment comprised of French military prisoners redeeming themselves by serving the emperor. Does not count into your population and trains itself given you deployed their quarters.
+* **The Vistula Legion**: A Polish legion of 50 elite line infantry which does not count into your population.
+* **The Red Lancers**: A regiment of elite lancers which does not count into your population.
+
+### Imperial Guard
+
+Access the mod's most powerful units at the end of the game at the price of a somewhat sluggish start.
+
+### Specialized regiments
+
+Bet on some over-specialized units to dazzle your opponent. Risky but paying if you know what you are doing.
