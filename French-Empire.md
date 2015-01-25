@@ -15,7 +15,7 @@ Recruit some powerful legions from your homecity that won't count into your popu
 *Units*
 
 * Line infantry, Light infantry, Grenadier
-* Dragoon, Lancer, Cuirassier
+* Dragoon, Lancer, Chasseur à cheval, Cuirassier
 * Cannon, Howitzer
 
 *Special*
@@ -31,7 +31,7 @@ Access the mod's most powerful units at the end of the game at the price of a so
 *Units*
 
 * Line infantry, Light infantry, Grenadier
-* Hussar, Cuirassier, Dragoon, Guard lancer, Guard chasseur à cheval
+* Hussar, Cuirassier, Dragoon, Chasseur à cheval, Guard lancer, Guard chasseur à cheval
 * Cannon, Howitzer, Heavy cannon
 
 *Special*
@@ -44,4 +44,6 @@ Bet on some over-specialized units to dazzle your opponent. Risky but paying if 
 
 *Units*
 
-*Special*
+* Line infantry, Voltigeur, Grenadier, Chasseur, Carabinier
+* Hussar, Grenadier à cheval, Carabinier à cheval, Chasseur à cheval
+* Cannon, Howitzer, Heavy cannon
