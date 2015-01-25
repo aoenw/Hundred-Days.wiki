@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Installation Notes]]
 * [[Mod Highlights]]
+* [[Buildings]]
 * [[Units Guide]]
   * [[Infantry]]
   * [[Cavalry]]
