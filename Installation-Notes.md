@@ -5,6 +5,7 @@ To install the *Hundred Days* mods, please follow these instructions:
 2. Go the place where AoE III is installed (typically: `Program Files (x86)/Microsoft Games`)
 3. Drag & drop the `Age of Empires III` folder of the release folder onto the folder where lies your `Age of Empires III` folder. The mod's files will then be merged into your game's ones.
 4. Navigate to `My Documents/My Games` and move the `AoE III - The Hundred Days` folder into it.
+5. Launch the mod through the `age3o.exe` program located in the AoE's directory (you probably want to create a shortcut for it).
 
 ## Mac
 Instructions to come.
