@@ -11,4 +11,6 @@ To install the *Hundred Days* mods, please follow these instructions:
 Instructions to come.
 
 ## Note
-The *Hundred Days* mods has been built to be considered by the game's engine as a full-fledged extension (as the Warchiefs or the Asian Dynasties, for instance). This means the mod won't overwrite any of your save files and can be played along with any extension of the game.
+The *Hundred Days* mods has been built to be considered by the game's engine as a full-fledged extension (as the Warchiefs or the Asian Dynasties, for instance).
+
+This means the mod won't overwrite any of your save files and can be played along with any extension of the game.
